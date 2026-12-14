@@ -1,4 +1,4 @@
-# 🛒 Supermarket POS & Sales Management System
+# 🛒 Retail Sales Management System (POS)
 
 A web-based Point of Sale (POS) and inventory sales tracking application developed for the **Web Engineering & Cloud Computing** module. This system allows cashiers to record item sales and store transaction data directly in a MySQL database.
 
