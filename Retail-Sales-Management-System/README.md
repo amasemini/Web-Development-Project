@@ -11,8 +11,8 @@ A web-based Point of Sale (POS) and inventory sales tracking application develop
 
 ## 🛠️ Technologies Used
 
-- **Frontend:** HTML5, CSS3
-- **Backend:** PHP
+- **Frontend:** HTML5, CSS3 (Adobe Dreamweaver)
+- **Backend:** PHP (Adobe Dreamweaver)
 - **Database:** MySQL (WampServer / phpMyAdmin)
 
 ## ⚙️ How to Run Locally
