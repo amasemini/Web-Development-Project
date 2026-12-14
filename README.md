@@ -31,3 +31,8 @@ Year: 2026
 This project is created for educational purposes.
 
 Thanks to all resources and tutorials that helped in developing this project.
+
+### 🛒 Retail Sales Management System (POS)
+A web-based Point of Sale (POS) system built using HTML, CSS, PHP, and MySQL to manage supermarket sales and inventory records.
+- **Folder:** [Retail-Sales-Management-System](./Retail-Sales-Management-System)
+
