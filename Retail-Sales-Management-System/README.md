@@ -22,4 +22,9 @@ A web-based Point of Sale (POS) and inventory sales tracking application develop
 3. Copy the project files into your local server root directory (`www` or `htdocs`).
 4. Open your browser and go to `http://localhost/supermarket_system/sales_page.html`.
 
-<img width="1366" height="725" alt="Screenshot (219)" src="https://github.com/user-attachments/assets/c899e5f8-d7ba-4fdc-ac73-ad5b31b88118" />
+<img width="1366" height="683" alt="Screenshot (245)" src="https://github.com/user-attachments/assets/128ee04a-bf2f-4fc3-a992-7faf174cc75b" />
+
+<img width="1366" height="686" alt="Screenshot (247)" src="https://github.com/user-attachments/assets/c0213ec1-4064-463b-89b3-d9edab0f92e7" />
+
+
+
